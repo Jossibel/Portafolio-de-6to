@@ -1,0 +1,11 @@
+server:
+  port: ${PORT:8086}
+spring:
+  application:
+    name: servicio-consenso
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
