@@ -2,6 +2,8 @@
 
 Microservicio `servicio-consenso` para el proyecto final de la Unidad 1, SyncChat. Tiene la elección de coordinador con el algoritmo Bully de la Práctica 10 y una votación para la decisión "Aprobar Transacción" donde se pueden marcar nodos bizantinos. La práctica se ejecuta desde la terminal con el script `consola-bft.sh`.
 
+El informe completo está en `Informe_APE11_BFT.pdf`.
+
 ## Cómo funciona
 
 1. Se crea un escenario con N nodos (mínimo 4) y se eligen cuáles son bizantinos.

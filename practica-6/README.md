@@ -4,6 +4,8 @@ Práctica integrada de monitoreo de flota. Combina la aplicación Java Spring Bo
 (actividades 5–8) con la capa IoT de Mosquitto, el simulador de sensores, el
 suscriptor SQLite y el puente MQTT → RabbitMQ.
 
+El informe completo está en `Informe_APE6_RabbitMQ_Spring_Boot.pdf`.
+
 ## Arquitectura
 
 ```text
