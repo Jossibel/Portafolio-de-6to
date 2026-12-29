@@ -2,6 +2,8 @@
 
 Práctica APE Nro. 008 de Sistemas Distribuidos (docente José Guamán). Son cuatro algoritmos en Python para sincronizar u ordenar eventos entre máquinas: Cristian y Berkeley con relojes físicos, Lamport y vectores de tiempo con relojes lógicos. Se probaron en tres máquinas, mi computadora y dos virtuales, y los paquetes se grabaron para analizarlos en Wireshark.
 
+El informe completo está en `Informe_APE8_Sincronizacion_Relojes.pdf`.
+
 ## Archivos
 
 ```text
