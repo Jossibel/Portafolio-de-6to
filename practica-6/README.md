@@ -32,7 +32,7 @@ mosquitto_broker :1883
 ## Estructura
 
 ```text
-practica_6/
+practica-6/
 ├── docker-compose.yml              # Mosquitto + RabbitMQ
 ├── docker-compose-rabbitmq.yml     # compose anterior (legado, no usar)
 ├── mosquitto/
@@ -82,11 +82,11 @@ Contraseña: admin123
 Panel: http://localhost:15672
 ```
 
-> Si antes estaba corriendo el Mosquitto de `/home/israel/practica_mqtt`, detén
+> La práctica 5 usa los mismos puertos y contenedores. Si está levantada, detén
 > ese proyecto para liberar el puerto `1883`:
 >
 > ```bash
-> docker compose -f /home/israel/practica_mqtt/docker-compose.yml down
+> docker compose -f ../practica-5/docker-compose.yml down
 > ```
 
 ## 2. Preparar el entorno Python
@@ -288,7 +288,7 @@ docker compose up -d
 Detén el Mosquitto anterior:
 
 ```bash
-docker compose -f /home/israel/practica_mqtt/docker-compose.yml down
+docker compose -f ../practica-5/docker-compose.yml down
 ```
 
 ### `database is locked` en SQLite
